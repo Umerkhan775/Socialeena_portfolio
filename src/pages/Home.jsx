@@ -124,9 +124,7 @@ export default function Home() {
 
   const WORK_TABS = [
     "Meta Ads Showcase",
-    "Feed Design & Visual Strategy",
-    "Content Created For Client — Clothing Brand",
-    "Story Strategy",
+    "SMM Work",
   ];
 
   return (
@@ -279,235 +277,267 @@ export default function Home() {
 
           <div className="space-y-16">
             {activeWorkTab === "Meta Ads Showcase" && (
-              <section id="work-meta-ads" className="scroll-mt-28">
-                <div className="mb-8 md:mb-12 text-left">
-                  <p className="text-xs md:text-sm font-black uppercase tracking-[0.2em] text-accent mb-3">
-                    Meta Ads Work
-                  </p>
-                  <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight">
-                    Meta Ads Showcase
-                  </h3>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-8 w-full justify-items-stretch sm:justify-items-start">
-                  {[
-                    {
-                      src: "images/work/work 2.webp",
-                      alt: "Meta Ads results screenshot 1",
-                      title: "Meta Ads Results",
-                      desc: "Generated 247 message conversations, 4.42% CTR, CPC as low as Rs. 5",
-                    },
-                    {
-                      src: "images/work/work1.webp",
-                      alt: "Meta Ads results screenshot 2",
-                      title: "Messaging Campaign",
-                      desc: "CPC and 247 messaging conversations (last 14 days)",
-                    },
-                  ].map((item) => (
-                    <motion.div
-                      key={item.src}
-                      initial={{ opacity: 0, y: 14 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 0.35, ease: "easeOut" }}
-                      whileHover={{ scale: 1.01 }}
-                      className="group bg-white/5 rounded-2xl border border-white/10 overflow-hidden cursor-pointer transition-shadow hover:shadow-2xl hover:shadow-black/40 flex flex-col h-full w-full max-w-md sm:max-w-none min-h-[44px]"
-                      onClick={() => setActivePortfolioItem(item)}
-                      role="button"
-                      tabIndex={0}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                          e.preventDefault();
-                          setActivePortfolioItem(item);
-                        }
-                      }}
-                    >
-                      <div className="relative bg-black/20">
-                        <img
-                          src={item.src}
-                          alt={item.alt}
-                          loading="lazy"
-                          width="1200"
-                          height="700"
-                          className="w-full h-48 sm:h-52 md:h-60 object-contain object-center p-4"
-                          referrerPolicy="no-referrer"
-                        />
-                        <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity bg-gradient-to-t from-black/40 via-transparent to-transparent" />
-                      </div>
-                      <div className="p-6 flex flex-col flex-1">
-                        <p className="text-white font-bold text-base md:text-xl leading-snug">
-                          {item.title}
-                        </p>
-                        <p className="text-white/70 text-sm md:text-base mt-2 leading-relaxed min-h-[3rem]">
-                          {item.desc}
-                        </p>
-                      </div>
-                    </motion.div>
-                  ))}
-                </div>
-              </section>
-            )}
-
-            {activeWorkTab === "Feed Design & Visual Strategy" && (
-              <section id="work-smm" className="scroll-mt-28 section-padding bg-white text-black rounded-3xl px-6 py-10 sm:px-8 sm:py-12">
-                <div className="max-w-5xl mx-auto">
-                  <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black font-serif font-bold tracking-tight text-center mb-8 sm:mb-12">
-                    Feed Design &amp; Visual Strategy
-                  </h3>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 md:gap-8 justify-items-center mb-10 sm:mb-12">
-                    {[
-                      { label: "Instagram feed design example 1", src: "/images/services/image 2.webp" },
-                      { label: "Instagram feed design example 2", src: "/images/services/image 1.webp" },
-                    ].map((item) => (
-                      <div
-                        key={item.label}
-                        className="w-full max-w-[210px] sm:max-w-[260px] md:max-w-[300px] overflow-hidden bg-black/5 rounded-2xl p-4 sm:p-5 md:p-6">
-                        <img src={item.src} alt={item.label} loading="lazy" width="800" height="1200" className="w-full h-full object-contain rounded-xl shadow-sm" />
-                      </div>
-                    ))}
-                  </div>
-
-                  <p className="text-base sm:text-lg md:text-xl text-black/85 leading-relaxed max-w-4xl mx-auto text-center font-medium">
-                    My own Instagram is my biggest proof. I transformed my feed from a scattered beginner profile into a clean,
-                    niche-focused brand page that is intentional, aesthetic, and built to attract the right audience. The result? 800+
-                    followers, inbound client messages, and 2 clients landed before hitting 500 followers. This is exactly what I
-                    do for your brand.
-                  </p>
-
-                  <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-2 sm:gap-4 text-sm sm:text-base md:text-lg font-bold tracking-wide text-center px-2">
-                    <span className="uppercase tracking-wide sm:tracking-widest">FOLLOW ALONG —</span>
-                    <a
-                      href="https://www.instagram.com/socioleena/"
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-blue-600 underline underline-offset-4 min-h-[44px] min-w-[44px] flex items-center justify-center"
-                    >
-                      @socioleena
-                    </a>
-                  </div>
-                </div>
-              </section>
-            )}
-
-            {activeWorkTab === "Content Created For Client — Clothing Brand" && (
-              <section id="work-client" className="flex flex-col items-center justify-center py-16 sm:py-20 md:py-24 bg-accent text-white relative overflow-hidden rounded-3xl">
-                <motion.div
-                  animate={{ backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"] }}
-                  transition={{ repeat: Infinity, duration: 10, ease: "linear" }}
-                  className="absolute inset-0 bg-gradient-to-r from-accent via-accent/80 to-accent bg-[length:200%_200%] pointer-events-none"
-                />
-                <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center justify-center w-full px-4 sm:px-6 md:px-12">
-                  <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif font-bold tracking-tight text-center mb-8 md:mb-12 text-white">
-                    Content Created For Client — Clothing Brand
-                  </h3>
-                  <div className="w-full">
-                    <div className="flex flex-row items-center justify-between py-3 sm:py-4 px-1 sm:px-8 gap-2 w-full min-w-0 max-w-4xl mx-auto mb-2">
-                      <p className="text-xs sm:text-base font-black uppercase tracking-wider md:tracking-[0.2em] text-black text-center rounded-full px-4 py-2 sm:py-3 bg-white cursor-pointer leading-tight w-full max-w-[45%] min-h-[44px] flex items-center justify-center">
-                        First Slide
-                      </p>
-                      <p className="text-xs sm:text-base font-black uppercase tracking-wider md:tracking-[0.2em] text-black text-center cursor-pointer rounded-full px-4 py-2 sm:py-3 bg-white leading-tight w-full max-w-[45%] min-h-[44px] flex items-center justify-center">
-                        Last Slide
-                      </p>
-                    </div>
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 md:gap-8 place-items-center bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 shadow-2xl shadow-black/20 max-w-4xl mx-auto w-full min-w-0 hover:shadow-none transition-all duration-300">
-                      <img
-                        src="/images/services/carouselmaker_image 2.webp"
-                        alt="Content created for client clothing brand"
-                        loading="lazy"
-                        width="900"
-                        height="900"
-                        className="w-full max-w-xl object-contain mx-auto"
-                        referrerPolicy="no-referrer"
-                      />
-                      <img
-                        src="/images/services/carouselmaker_image 3.webp"
-                        alt="Content created for client clothing brand"
-                        loading="lazy"
-                        width="900"
-                        height="900"
-                        className="w-full max-w-xl object-contain mx-auto"
-                        referrerPolicy="no-referrer"
-                      />
-                      <img
-                        src="/images/services/carouselmaker_image 1.webp"
-                        alt="Content created for client clothing brand"
-                        loading="lazy"
-                        width="900"
-                        height="900"
-                        className="w-full max-w-xl object-contain mx-auto"
-                        referrerPolicy="no-referrer"
-                      />
-                      <img
-                        src="/images/services/carouselmaker_image 4.webp"
-                        alt="Content created for client clothing brand"
-                        loading="lazy"
-                        width="900"
-                        height="900"
-                        className="w-full max-w-xl object-contain mx-auto"
-                        referrerPolicy="no-referrer"
-                      />
-                    </div>
-                    <div className="flex justify-center mt-8 sm:mt-10">
-                      <a
-                        href="#contact"
-                        className="bg-black text-white px-6 py-4 sm:px-8 sm:py-5 rounded-full text-sm sm:text-base font-bold uppercase tracking-wider sm:tracking-widest hover:bg-white hover:text-black transition-all min-h-[44px] w-full sm:w-auto max-w-sm flex items-center justify-center cursor-pointer border-2 border-black"
-                      >
-                        Chat with me
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </section>
-            )}
-
-            {activeWorkTab === "Story Strategy" && (
-              <motion.div
-                key="story-strategy"
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                className="relative section-padding py-20 sm:py-24 overflow-hidden bg-black text-white rounded-3xl border border-white/10"
-              >
-                <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[140%] max-w-4xl h-[420px] bg-accent/20 blur-[140px] rounded-full pointer-events-none opacity-40 mix-blend-screen" />
-                <div className="relative z-10 max-w-6xl mx-auto w-full px-4 sm:px-6 md:px-12">
-                  <div className="text-center mb-16 md:mb-24">
-                    <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-white px-5 py-2.5 rounded-full text-xs font-black uppercase tracking-[0.2em] mb-8">
-                      <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-                      Story Strategy
-                    </div>
-
-                    <h3 className="text-4xl sm:text-5xl md:text-6xl font-serif font-bold tracking-tight mb-8">
-                      Story<span className="text-accent italic">Strategy.</span>
-                    </h3>
-
-                    <p className="text-lg sm:text-xl md:text-2xl text-white/70 font-medium text-balance max-w-3xl mx-auto leading-relaxed">
-                      Here's how I use stories to communicate with an audience in a way that feels human, not promotional.
+              <div className="space-y-16">
+                <section id="work-meta-ads" className="scroll-mt-28">
+                  <div className="mb-8 md:mb-12 text-left">
+                    <p className="text-xs md:text-sm font-black uppercase tracking-[0.2em] text-accent mb-3">
+                      Meta Ads Work
                     </p>
+                    <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight">
+                      Meta Ads Showcase
+                    </h3>
                   </div>
 
-                  <div className="grid grid-cols-1 md:grid-cols-3 items-center justify-center gap-10 sm:gap-12 lg:gap-16 w-full mx-auto">
-                    {[video1, video2, video3].map((src, index) => (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 md:gap-8 w-full justify-items-stretch sm:justify-items-start">
+                    {[
+                      {
+                        src: "images/work/work 2.webp",
+                        alt: "Meta Ads results screenshot 1",
+                        title: "Meta Ads Results",
+                        desc: "Generated 247 message conversations, 4.42% CTR, CPC as low as Rs. 5",
+                      },
+                      {
+                        src: "images/work/work1.webp",
+                        alt: "Meta Ads results screenshot 2",
+                        title: "Messaging Campaign",
+                        desc: "CPC and 247 messaging conversations (last 14 days)",
+                      },
+                    ].map((item) => (
                       <motion.div
-                        key={src}
-                        initial={{ opacity: 0, y: 24 }}
+                        key={item.src}
+                        initial={{ opacity: 0, y: 14 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        transition={{ delay: index * 0.1, duration: 0.5 }}
-                        className="relative group flex flex-col items-center w-full max-w-[320px] mx-auto"
+                        transition={{ duration: 0.35, ease: "easeOut" }}
+                        whileHover={{ scale: 1.01 }}
+                        className="group bg-white/5 rounded-2xl border border-white/10 overflow-hidden cursor-pointer transition-shadow hover:shadow-2xl hover:shadow-black/40 flex flex-col h-full w-full max-w-md sm:max-w-none min-h-[44px]"
+                        onClick={() => setActivePortfolioItem(item)}
+                        role="button"
+                        tabIndex={0}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            setActivePortfolioItem(item);
+                          }
+                        }}
                       >
-                        <div className="absolute top-0 w-full h-[440px] bg-accent/20 blur-3xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
-                        <div className="relative rounded-[2rem] sm:rounded-[2.5rem] border-[6px] border-white/10 group-hover:border-white/20 w-[80vw] sm:w-[260px] md:w-full aspect-[9/16] max-w-[320px] mx-auto bg-black shadow-2xl shrink-0 transition-all duration-500 overflow-hidden hover:scale-[1.03] z-10">
-                          <MobileOptimizedVideo src={src} />
-                          <div className="absolute inset-0 z-20 pointer-events-none rounded-[1.6rem] sm:rounded-[2.1rem] bg-gradient-to-tr from-transparent via-white/5 to-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                        <div className="relative bg-black/20">
+                          <img
+                            src={item.src}
+                            alt={item.alt}
+                            loading="lazy"
+                            width="1200"
+                            height="700"
+                            className="w-full h-48 sm:h-52 md:h-60 object-contain object-center p-4"
+                            referrerPolicy="no-referrer"
+                          />
+                          <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+                        </div>
+                        <div className="p-6 flex flex-col flex-1">
+                          <p className="text-white font-bold text-base md:text-xl leading-snug">
+                            {item.title}
+                          </p>
+                          <p className="text-white/70 text-sm md:text-base mt-2 leading-relaxed min-h-[3rem]">
+                            {item.desc}
+                          </p>
                         </div>
                       </motion.div>
                     ))}
                   </div>
-                </div>
-              </motion.div>
+                </section>
+
+                <section className="scroll-mt-28 rounded-3xl border border-white/10 bg-white/5 px-6 py-8 sm:px-8 sm:py-10 md:px-10">
+                  <div className="mb-8 text-left">
+                    <p className="text-xs md:text-sm font-black uppercase tracking-[0.2em] text-accent mb-3">
+                      SMM Results
+                    </p>
+                    <h3 className="text-3xl sm:text-4xl md:text-5xl font-serif text-white leading-tight">
+                      SMM Results
+                    </h3>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
+                    {[
+                      { value: "800+", label: "Followers", desc: "Built a niche-focused Instagram presence that attracts the right audience." },
+                      { value: "2", label: "Clients Landed", desc: "Generated inbound enquiries before hitting 500 followers." },
+                      { value: "100%", label: "Intentional Branding", desc: "Created a consistent feed that feels premium, clear, and conversion-ready." },
+                    ].map((item) => (
+                      <div key={item.label} className="rounded-2xl border border-white/10 bg-black/20 p-6 sm:p-7">
+                        <p className="text-3xl sm:text-4xl font-black text-accent mb-3">{item.value}</p>
+                        <p className="text-lg font-semibold text-white mb-2">{item.label}</p>
+                        <p className="text-sm sm:text-base text-white/70 leading-relaxed">{item.desc}</p>
+                      </div>
+                    ))}
+                  </div>
+                </section>
+              </div>
             )}
 
-            
+            {activeWorkTab === "SMM Work" && (
+              <div className="space-y-16">
+                <div className="mb-4 text-left">
+                  <p className="text-xs md:text-sm font-black uppercase tracking-[0.2em] text-accent mb-3">
+                    SMM Work
+                  </p>
+                  <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif text-white leading-tight">
+                    Social Media Management Work
+                  </h3>
+                </div>
+
+                <section id="work-smm" className="scroll-mt-28 section-padding bg-white text-black rounded-3xl px-6 py-10 sm:px-8 sm:py-12">
+                  <div className="max-w-5xl mx-auto">
+                    <h3 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-black font-serif font-bold tracking-tight text-center mb-8 sm:mb-12">
+                      Feed Design &amp; Visual Strategy
+                    </h3>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 md:gap-8 justify-items-center mb-10 sm:mb-12">
+                      {[
+                        { label: "Instagram feed design example 1", src: "/images/services/image 2.webp" },
+                        { label: "Instagram feed design example 2", src: "/images/services/image 1.webp" },
+                      ].map((item) => (
+                        <div
+                          key={item.label}
+                          className="w-full max-w-[210px] sm:max-w-[260px] md:max-w-[300px] overflow-hidden bg-black/5 rounded-2xl p-4 sm:p-5 md:p-6">
+                          <img src={item.src} alt={item.label} loading="lazy" width="800" height="1200" className="w-full h-full object-contain rounded-xl shadow-sm" />
+                        </div>
+                      ))}
+                    </div>
+
+                    <p className="text-base sm:text-lg md:text-xl text-black/85 leading-relaxed max-w-4xl mx-auto text-center font-medium">
+                      My own Instagram is my biggest proof. I transformed my feed from a scattered beginner profile into a clean,
+                      niche-focused brand page that is intentional, aesthetic, and built to attract the right audience. The result? 800+
+                      followers, inbound client messages, and 2 clients landed before hitting 500 followers. This is exactly what I
+                      do for your brand.
+                    </p>
+
+                    <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-2 sm:gap-4 text-sm sm:text-base md:text-lg font-bold tracking-wide text-center px-2">
+                      <span className="uppercase tracking-wide sm:tracking-widest">FOLLOW ALONG —</span>
+                      <a
+                        href="https://www.instagram.com/socioleena/"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-blue-600 underline underline-offset-4 min-h-[44px] min-w-[44px] flex items-center justify-center"
+                      >
+                        @socioleena
+                      </a>
+                    </div>
+                  </div>
+                </section>
+
+                <section id="work-client" className="flex flex-col items-center justify-center py-16 sm:py-20 md:py-24 bg-accent text-white relative overflow-hidden rounded-3xl">
+                  <motion.div
+                    animate={{ backgroundPosition: ["0% 50%", "100% 50%", "0% 50%"] }}
+                    transition={{ repeat: Infinity, duration: 10, ease: "linear" }}
+                    className="absolute inset-0 bg-gradient-to-r from-accent via-accent/80 to-accent bg-[length:200%_200%] pointer-events-none"
+                  />
+                  <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center justify-center w-full px-4 sm:px-6 md:px-12">
+                    <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif font-bold tracking-tight text-center mb-8 md:mb-12 text-white">
+                      Content Created For Client — Clothing Brand
+                    </h3>
+                    <div className="w-full">
+                      <div className="flex flex-row items-center justify-between py-3 sm:py-4 px-1 sm:px-8 gap-2 w-full min-w-0 max-w-4xl mx-auto mb-2">
+                        <p className="text-xs sm:text-base font-black uppercase tracking-wider md:tracking-[0.2em] text-black text-center rounded-full px-4 py-2 sm:py-3 bg-white cursor-pointer leading-tight w-full max-w-[45%] min-h-[44px] flex items-center justify-center">
+                          First Slide
+                        </p>
+                        <p className="text-xs sm:text-base font-black uppercase tracking-wider md:tracking-[0.2em] text-black text-center cursor-pointer rounded-full px-4 py-2 sm:py-3 bg-white leading-tight w-full max-w-[45%] min-h-[44px] flex items-center justify-center">
+                          Last Slide
+                        </p>
+                      </div>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 md:gap-8 place-items-center bg-white rounded-2xl sm:rounded-3xl p-4 sm:p-6 md:p-8 shadow-2xl shadow-black/20 max-w-4xl mx-auto w-full min-w-0 hover:shadow-none transition-all duration-300">
+                        <img
+                          src="/images/services/carouselmaker_image 2.webp"
+                          alt="Content created for client clothing brand"
+                          loading="lazy"
+                          width="900"
+                          height="900"
+                          className="w-full max-w-xl object-contain mx-auto"
+                          referrerPolicy="no-referrer"
+                        />
+                        <img
+                          src="/images/services/carouselmaker_image 3.webp"
+                          alt="Content created for client clothing brand"
+                          loading="lazy"
+                          width="900"
+                          height="900"
+                          className="w-full max-w-xl object-contain mx-auto"
+                          referrerPolicy="no-referrer"
+                        />
+                        <img
+                          src="/images/services/carouselmaker_image 1.webp"
+                          alt="Content created for client clothing brand"
+                          loading="lazy"
+                          width="900"
+                          height="900"
+                          className="w-full max-w-xl object-contain mx-auto"
+                          referrerPolicy="no-referrer"
+                        />
+                        <img
+                          src="/images/services/carouselmaker_image 4.webp"
+                          alt="Content created for client clothing brand"
+                          loading="lazy"
+                          width="900"
+                          height="900"
+                          className="w-full max-w-xl object-contain mx-auto"
+                          referrerPolicy="no-referrer"
+                        />
+                      </div>
+                      <div className="flex justify-center mt-8 sm:mt-10">
+                        <a
+                          href="#contact"
+                          className="bg-black text-white px-6 py-4 sm:px-8 sm:py-5 rounded-full text-sm sm:text-base font-bold uppercase tracking-wider sm:tracking-widest hover:bg-white hover:text-black transition-all min-h-[44px] w-full sm:w-auto max-w-sm flex items-center justify-center cursor-pointer border-2 border-black"
+                        >
+                          Chat with me
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <motion.div
+                  key="story-strategy"
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="relative section-padding py-20 sm:py-24 overflow-hidden bg-black text-white rounded-3xl border border-white/10"
+                >
+                  <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[140%] max-w-4xl h-[420px] bg-accent/20 blur-[140px] rounded-full pointer-events-none opacity-40 mix-blend-screen" />
+                  <div className="relative z-10 max-w-6xl mx-auto w-full px-4 sm:px-6 md:px-12">
+                    <div className="text-center mb-16 md:mb-24">
+                      <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 text-white px-5 py-2.5 rounded-full text-xs font-black uppercase tracking-[0.2em] mb-8">
+                        <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+                        Story Strategy
+                      </div>
+
+                      <h3 className="text-4xl sm:text-5xl md:text-6xl font-serif font-bold tracking-tight mb-8">
+                        Story<span className="text-accent italic">Strategy.</span>
+                      </h3>
+
+                      <p className="text-lg sm:text-xl md:text-2xl text-white/70 font-medium text-balance max-w-3xl mx-auto leading-relaxed">
+                        Here's how I use stories to communicate with an audience in a way that feels human, not promotional.
+                      </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 items-center justify-center gap-10 sm:gap-12 lg:gap-16 w-full mx-auto">
+                      {[video1, video2, video3].map((src, index) => (
+                        <motion.div
+                          key={src}
+                          initial={{ opacity: 0, y: 24 }}
+                          whileInView={{ opacity: 1, y: 0 }}
+                          viewport={{ once: true }}
+                          transition={{ delay: index * 0.1, duration: 0.5 }}
+                          className="relative group flex flex-col items-center w-full max-w-[320px] mx-auto"
+                        >
+                          <div className="absolute top-0 w-full h-[440px] bg-accent/20 blur-3xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+                          <div className="relative rounded-[2rem] sm:rounded-[2.5rem] border-[6px] border-white/10 group-hover:border-white/20 w-[80vw] sm:w-[260px] md:w-full aspect-[9/16] max-w-[320px] mx-auto bg-black shadow-2xl shrink-0 transition-all duration-500 overflow-hidden hover:scale-[1.03] z-10">
+                            <MobileOptimizedVideo src={src} />
+                            <div className="absolute inset-0 z-20 pointer-events-none rounded-[1.6rem] sm:rounded-[2.1rem] bg-gradient-to-tr from-transparent via-white/5 to-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                          </div>
+                        </motion.div>
+                      ))}
+                    </div>
+                  </div>
+                </motion.div>
+              </div>
+            )}
           </div>
         </div>
       </motion.section>
