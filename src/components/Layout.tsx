@@ -1,16 +1,8 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Menu, X } from 'lucide-react';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faInstagram, faFacebook, faLinkedin, faWhatsapp } from '@fortawesome/free-brands-svg-icons';
+import { Menu, X, Instagram, Facebook, Linkedin, Mail, Phone } from 'lucide-react';
 import { cn } from '../lib/utils';
 
-const SOCIAL_LINKS = [
-  { icon: faInstagram, href: 'https://www.instagram.com/socioleena/', label: 'Instagram' },
-  { icon: faFacebook, href: 'https://www.facebook.com/socioleena', label: 'Facebook' },
-  { icon: faLinkedin, href: 'https://www.linkedin.com/in/aleenaaleem/', label: 'LinkedIn' },
-  { icon: faWhatsapp, href: 'https://wa.me/+923412559438', label: 'WhatsApp' },
-];
 
 const NAV_LINKS = [
   { name: 'Home', href: '#home' },
@@ -153,13 +145,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                 </div>
               ))}
             </div>
-            <div className="flex gap-4 md:gap-6 mt-6 md:mt-8">
-              {SOCIAL_LINKS.map((social) => (
-                <a key={social.label} href={social.href} target="_blank" rel="noreferrer" className="text-ink/60 hover:text-accent">
-                  <FontAwesomeIcon icon={social.icon} size="lg" />
-                </a>
-              ))}
-            </div>
+
           </motion.div>
         )}
       </AnimatePresence>
@@ -196,18 +182,22 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </div>
           <div>
             <h3 className="text-sm uppercase tracking-widest mb-4 md:mb-6 font-bold text-accent">Connect</h3>
-            <div className="flex gap-3 md:gap-4">
-              {SOCIAL_LINKS.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-accent hover:text-white hover:border-accent transition-all"
-                >
-                  <FontAwesomeIcon icon={social.icon} />
-                </a>
-              ))}
+            <p className="text-white/70 text-sm md:text-base max-w-sm mb-4">
+              Reach out via email or phone to start a conversation.
+            </p>
+            <div className="flex items-center gap-3">
+              <a href="https://www.instagram.com/socioleena/" target="_blank" rel="noreferrer" aria-label="Instagram" className="text-white/90 hover:text-accent transition-colors">
+                <Instagram size={20} />
+              </a>
+              <a href="mailto:rajputaleena02@gmail.com" aria-label="Email" className="text-white/90 hover:text-accent transition-colors">
+                <Mail size={20} />
+              </a>
+              <a href="tel:+923412559438" aria-label="Phone" className="text-white/90 hover:text-accent transition-colors">
+                <Phone size={20} />
+              </a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="text-white/90 hover:text-accent transition-colors">
+                <Linkedin size={20} />
+              </a>
             </div>
           </div>
         </div>

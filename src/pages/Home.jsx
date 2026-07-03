@@ -1,8 +1,6 @@
 import React from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Star, Quote, TrendingUp, CheckCircle2, X, Mail, MessageCircle, Award } from 'lucide-react';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faInstagram, faFacebook, faLinkedin, faWhatsapp, faTiktok } from '@fortawesome/free-brands-svg-icons';
+import { Star, Quote, TrendingUp, CheckCircle2, X, Mail, MessageCircle, Award, Instagram, Facebook, Linkedin } from 'lucide-react';
 
 import video1 from '../assets/videos/video1.mp4';
 import video2 from '../assets/videos/video2.mp4';
@@ -120,11 +118,11 @@ export default function Home() {
   const [showMetaAdsModal, setShowMetaAdsModal] = React.useState(false);
   const [activePortfolioItem, setActivePortfolioItem] = React.useState(null);
 
-  const [activeWorkTab, setActiveWorkTab] = React.useState("Meta Ads Showcase");
+  const [activeWorkTab, setActiveWorkTab] = React.useState("Meta Ads Results");
 
   const WORK_TABS = [
-    "Meta Ads Showcase",
-    "SMM Work",
+    "Meta Ads Results",
+    "SMM Results",
   ];
 
   return (
@@ -190,20 +188,21 @@ export default function Home() {
           </div>
           <div className="order-1 lg:order-2 text-center lg:text-left">
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-serif mb-6 md:mb-8 leading-tight text-white text-balance break-words">
-              HELPING BRANDS <span className="text-accent italic">WIN</span> WITH META ADS & SOCIAL MEDIA!
+              Content + Meta Ads strategist for e‑commerce Brands.  
+I build repeatable revenue systems
             </h2>
             <p className="text-lg sm:text-xl md:text-2xl text-white/70 mb-6 md:mb-8 leading-relaxed">
-              I'm Aleena, the voice behind SocioLeena: a Meta Ads strategist and social media manager from Pakistan. I help e-commerce brands generate sales, build a scroll-stopping presence, and grow online with clarity. No fluff, just results.
+             
+ I’m Aleena, the mind behind Socioleena.
+I build content funnels and Meta campaigns that grow E-commerce brands with clarity, consistency, and measurable ROAS, not empty engagement.
             </p>
-            <div className="flex gap-3 items-center justify-center lg:justify-start flex-nowrap overflow-x-auto py-2">
-              <a href="https://www.instagram.com/socioleena/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-accent transition-colors p-2 min-w-[44px] min-h-[44px] flex-shrink-0 flex items-center justify-center border border-white rounded-full"><FontAwesomeIcon icon={faInstagram} size="lg" /></a>
-              <a href="https://www.facebook.com/socioleena" target="_blank" rel="noopener noreferrer" className="text-white hover:text-accent transition-colors p-2 min-w-[44px] min-h-[44px] flex-shrink-0 flex items-center justify-center border border-white rounded-full"><FontAwesomeIcon icon={faFacebook} size="lg" /></a>
-              <a href="https://www.linkedin.com/in/aleenaaleem/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-accent transition-colors p-2 min-w-[44px] min-h-[44px] flex-shrink-0 flex items-center justify-center border border-white rounded-full"><FontAwesomeIcon icon={faLinkedin} size="lg" /></a>
-              <a href="https://wa.me/+923412559438" target="_blank" rel="noopener noreferrer" className="text-white hover:text-accent transition-colors p-2 min-w-[44px] min-h-[44px] flex-shrink-0 flex items-center justify-center border border-white rounded-full"><FontAwesomeIcon icon={faWhatsapp} size="lg" /></a>
-              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="text-white hover:text-accent transition-colors p-2 min-w-[44px] min-h-[44px] flex-shrink-0 flex items-center justify-center border border-white rounded-full"><FontAwesomeIcon icon={faTiktok} size="lg" /></a>
-            </div>
+            <div className="py-2"></div>
+            <a href="https://calendly.com/aleenaaleem/new-meeting-1" target="_blank" rel="noreferrer" className="bg-accent text-black px-8 py-4 rounded-full text-sm sm:text-base font-bold uppercase tracking-[0.18em] hover:bg-white hover:text-black border border-accent transition-all">
+              Book a growth call
+            </a>
           </div>
         </div>
+        
       </motion.section>
 
       {/* Brands Section */}
@@ -247,9 +246,11 @@ export default function Home() {
             <a href="#contact" className="bg-black text-white px-8 py-4 rounded-full text-sm sm:text-base font-bold uppercase tracking-[0.18em] hover:bg-white hover:text-black border border-black transition-all">
               Hire me
             </a>
+            
             <a href="https://www.instagram.com/socioleena/" target="_blank" rel="noreferrer" className="text-black underline underline-offset-4 text-sm sm:text-base font-semibold">
               Follow my journey on Instagram
             </a>
+            
           </div>
         </div>
       </motion.section>
@@ -276,7 +277,7 @@ export default function Home() {
           </div>
 
           <div className="space-y-16">
-            {activeWorkTab === "Meta Ads Showcase" && (
+            {activeWorkTab === "Meta Ads Results" && (
               <div className="space-y-16">
                 <section id="work-meta-ads" className="scroll-mt-28">
                   <div className="mb-8 md:mb-12 text-left">
@@ -301,6 +302,18 @@ export default function Home() {
                         alt: "Meta Ads results screenshot 2",
                         title: "Messaging Campaign",
                         desc: "CPC and 247 messaging conversations (last 14 days)",
+                      },
+                      {
+                        src: "images/work/FOR PORTFOLIO - Meta ads 1.jpg",
+                        alt: "Meta Ads results screenshot 3",
+                        title: "Meta Ads Performance",
+                        desc: "Generated 510 messaging conversations at PKR 34/conv, and the brand hit 4x ROAS",
+                      },
+                      {
+                        src: "images/work/FOR PORTFOLIO-Metaads 2.jpg",
+                        alt: "Meta Ads results screenshot 4",
+                        title: "Campaign Results",
+                        desc: "High reach and cost-efficient messaging performance.",
                       },
                     ].map((item) => (
                       <motion.div
@@ -373,7 +386,7 @@ export default function Home() {
               </div>
             )}
 
-            {activeWorkTab === "SMM Work" && (
+            {activeWorkTab === "SMM Results" && (
               <div className="space-y-16">
                 <div className="mb-4 text-left">
                   <p className="text-xs md:text-sm font-black uppercase tracking-[0.2em] text-accent mb-3">
@@ -409,8 +422,64 @@ export default function Home() {
                       followers, inbound client messages, and 2 clients landed before hitting 500 followers. This is exactly what I
                       do for your brand.
                     </p>
+                    
+                    <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                      <div className="flex flex-col gap-6">
+                        <div className="rounded-2xl bg-black/5 p-4 flex items-center justify-center">
+                          <img
+                            src="/images/work/work 4.jpg"
+                            alt="SMM analytics screenshot - Brand 1"
+                            loading="lazy"
+                            className="w-full h-auto object-contain rounded-lg shadow-sm"
+                            referrerPolicy="no-referrer"
+                          />
+                        </div>
+                        <div className="rounded-2xl border-2 border-black/20 bg-white/60 p-6 sm:p-7 backdrop-blur-sm">
+                          <h4 className="text-lg sm:text-xl md:text-2xl font-serif font-bold text-black mb-4">
+                            Managed a Clothing brand's Instagram
+                          </h4>
+                          <div className="space-y-3">
+                            <div className="flex items-baseline justify-between">
+                              <span className="text-lg text-black/70">Views in 1 month:</span>
+                              <span className="text-2xl sm:text-3xl font-black text-black">734K+</span>
+                            </div>
+                            <div className="flex items-baseline justify-between">
+                              <span className="text-lg text-black/70">Non-followers reached:</span>
+                              <span className="text-2xl sm:text-3xl font-black text-black">97.2%</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
 
-                    <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-2 sm:gap-4 text-sm sm:text-base md:text-lg font-bold tracking-wide text-center px-2">
+                      <div className="flex flex-col gap-6">
+                        <div className="rounded-2xl bg-black/5 p-4 flex items-center justify-center">
+                          <img
+                            src="/images/work/work 3.jpg"
+                            alt="SMM analytics screenshot - Brand 2"
+                            loading="lazy"
+                            className="w-full h-auto object-contain rounded-lg shadow-sm"
+                            referrerPolicy="no-referrer"
+                          />
+                        </div>
+                        <div className="rounded-2xl border-2 border-black/20 bg-white/60 p-6 sm:p-7 backdrop-blur-sm">
+                          <h4 className="text-lg sm:text-xl md:text-2xl font-serif font-bold text-black mb-4">
+                            734k views in 1.5 months for another brand
+                          </h4>
+                          <div className="space-y-3">
+                            <div className="flex items-baseline justify-between">
+                              <span className="text-lg text-black/70">Views in 1.5 months:</span>
+                              <span className="text-2xl sm:text-3xl font-black text-black">430K</span>
+                            </div>
+                            <div className="flex items-baseline justify-between">
+                              <span className="text-lg text-black/70">Non-followers reached:</span>
+                              <span className="text-2xl sm:text-3xl font-black text-black">97%</span>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="mt-10 sm:mt-12 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-2 sm:gap-4 text-sm sm:text-base md:text-lg font-bold tracking-wide text-center px-2">
                       <span className="uppercase tracking-wide sm:tracking-widest">FOLLOW ALONG —</span>
                       <a
                         href="https://www.instagram.com/socioleena/"
@@ -767,12 +836,18 @@ function ContactLinksSection({ id }) {
         <div className="flex flex-col lg:flex-row items-center justify-between bg-black w-full rounded-3xl sm:rounded-[4rem] px-3 sm:px-10 py-6 sm:py-12 mt-8 sm:mt-16 mb-12 gap-5 lg:gap-6 shadow-2xl border border-white/5">
 
           {/* Left Side: Social Media Icons */}
-          <div className="flex flex-nowrap items-center justify-center gap-1.5 sm:gap-4 w-full lg:w-max overflow-x-auto [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden pb-1 lg:pb-0">
-            <a href="https://www.instagram.com/socioleena/" target="_blank" rel="noopener noreferrer" className="text-white drop-shadow-md hover:text-[#FF2D78] hover:-translate-y-1 bg-white/5 hover:bg-[#FF2D78]/10 transition-all p-1.5 sm:p-3 rounded-full flex-shrink-0 flex items-center justify-center min-w-[36px] sm:min-w-[44px] min-h-[36px] sm:min-h-[44px]"><FontAwesomeIcon icon={faInstagram} className="text-[14px] sm:text-lg" /></a >
-            <a href="https://www.facebook.com/socioleena" target="_blank" rel="noopener noreferrer" className="text-white drop-shadow-md hover:text-[#FF2D78] hover:-translate-y-1 bg-white/5 hover:bg-[#FF2D78]/10 transition-all p-1.5 sm:p-3 rounded-full flex-shrink-0 flex items-center justify-center min-w-[36px] sm:min-w-[44px] min-h-[36px] sm:min-h-[44px]"><FontAwesomeIcon icon={faFacebook} className="text-[14px] sm:text-lg" /></a>
-            <a href="https://www.linkedin.com/in/aleenaaleem/" target="_blank" rel="noopener noreferrer" className="text-white drop-shadow-md hover:text-[#FF2D78] hover:-translate-y-1 bg-white/5 hover:bg-[#FF2D78]/10 transition-all p-1.5 sm:p-3 rounded-full flex-shrink-0 flex items-center justify-center min-w-[36px] sm:min-w-[44px] min-h-[36px] sm:min-h-[44px]"><FontAwesomeIcon icon={faLinkedin} className="text-[14px] sm:text-lg" /></a>
-            <a href="https://wa.me/+923412559438" target="_blank" rel="noopener noreferrer" className="text-white drop-shadow-md hover:text-[#FF2D78] hover:-translate-y-1 bg-white/5 hover:bg-[#FF2D78]/10 transition-all p-1.5 sm:p-3 rounded-full flex-shrink-0 flex items-center justify-center min-w-[36px] sm:min-w-[44px] min-h-[36px] sm:min-h-[44px]"><FontAwesomeIcon icon={faWhatsapp} className="text-[14px] sm:text-lg" /></a>
-            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="text-white drop-shadow-md hover:text-[#FF2D78] hover:-translate-y-1 bg-white/5 hover:bg-[#FF2D78]/10 transition-all p-1.5 sm:p-3 rounded-full flex-shrink-0 flex items-center justify-center min-w-[36px] sm:min-w-[44px] min-h-[36px] sm:min-h-[44px]"><FontAwesomeIcon icon={faTiktok} className="text-[14px] sm:text-lg" /></a>
+          <div className="flex items-center gap-3 md:gap-4">
+            <a href="https://www.instagram.com/socioleena/" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/5 hover:bg-white/10 transition-colors">
+              <Instagram className="w-5 h-5 text-white" />
+            </a>
+
+            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/5 hover:bg-white/10 transition-colors">
+              <Facebook className="w-5 h-5 text-white" />
+            </a>
+
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white/5 hover:bg-white/10 transition-colors">
+              <Linkedin className="w-5 h-5 text-white" />
+            </a>
           </div>
 
           {/* Right Side: Phone & Email */}
